@@ -1,0 +1,8 @@
+langchain
+langchain-core
+langchain-community
+langgraph
+langchain-google-genai
+arxiv
+pymupdf
+pydantic
